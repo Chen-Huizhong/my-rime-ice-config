@@ -1,0 +1,10 @@
+patch:
+  # Start in English and remember the emoji setting from the switcher.
+  switches/@0/states: [中, A]
+  switches/@0/reset: 1
+  switches/@3/reset: null
+
+  # Display Flypy codes without expanding them to full pinyin.
+  translator/preedit_format:
+    - xform/ü/v/
+    - xform/(?<=[A-Z])\s(?=[A-Z])//

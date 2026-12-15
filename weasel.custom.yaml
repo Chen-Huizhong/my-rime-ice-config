@@ -1,31 +1,26 @@
-customization:
-  distribution_code_name: Weasel
-  distribution_version: 0.17.4
-  generator: "Weasel::UIStyleSettings"
-  modified_time: "Tue Jan 13 09:44:33 2026"
-  rime_version: 1.13.1
 patch:
-  app_options:
-    cmd.exe: {ascii_mode: true}
-    firefox.exe: {inline_preedit: true}
-    goldendict.exe: {ascii_mode: true}
-    mobaxterm.exe: {ascii_mode: true}
-    powershell.exe: {ascii_mode: true}
-    windowsterminal.exe: {ascii_mode: true}
-  global_ascii: false
-  show_notifications: true
-  show_notifications_time: 1200
+  # Inherit the other application settings from weasel.yaml.
+  app_options/cmd.exe: {ascii_mode: true}
+  app_options/code.exe: {ascii_mode: true}
+  app_options/goldendict.exe: {ascii_mode: true}
+  app_options/matlab.exe: {ascii_mode: true}
+  app_options/mobaxterm.exe: {ascii_mode: true}
+  app_options/powershell.exe: {ascii_mode: true}
+  app_options/pwsh.exe: {ascii_mode: true}
+  app_options/pycharm64.exe: {ascii_mode: true}
+  app_options/windowsterminal.exe: {ascii_mode: true}
+
+  # Replace the full style so labels inherit the candidate font and size.
   style:
     antialias_mode: force_dword
     ascii_tip_follow_cursor: false
     candidate_abbreviate_length: 30
     click_to_capture: false
-    color_scheme: luna  # or google
+    color_scheme: luna
     comment_font_face: "Ysabeau Office Regular"
     comment_font_point: 12
     display_tray_icon: false
     enhanced_position: true
-    # font_face: "Segoe UI Emoji:23:23, Segoe UI Emoji:2a:2a, Segoe UI Emoji:30:39, Segoe UI Emoji:fe0f:fe0f, Segoe UI Emoji:20e3:20e3, Segoe UI, Microsoft YaHei, DengXian, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol"
     # 23 represents `#`, 2a represents `*`, 30:39 represent numbers
     font_face: "Segoe UI Emoji:23:23, Segoe UI Emoji:2a:2a, Ysabeau Office:30:39, Segoe UI Emoji:fe0f:fe0f, Segoe UI Emoji:20e3:20e3, Ysabeau Office, LXGW WenKai GB Screen, DengXian, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol"
     font_point: 16
@@ -33,9 +28,27 @@ patch:
     horizontal: false
     hover_type: none
     inline_preedit: true
-    # label_font_face: "Ysabeau Office"
     label_format: "%s."
-    layout: {align_type: center, baseline: 0, border_width: 2, candidate_spacing: 2, corner_radius: 8, hilite_padding: 8, hilite_spacing: 4, linespacing: -2, margin_x: 2, margin_y: 2, max_height: 600, max_width: 0, min_height: 0, min_width: 10, round_corner: 8, shadow_offset_x: 4, shadow_offset_y: 4, shadow_radius: 0, spacing: 13}
+    layout:
+      align_type: center
+      baseline: 0
+      border_width: 2
+      candidate_spacing: 2
+      corner_radius: 8
+      hilite_padding: 8
+      hilite_spacing: 4
+      linespacing: -2
+      margin_x: 2
+      margin_y: 2
+      max_height: 600
+      max_width: 0
+      min_height: 0
+      min_width: 10
+      round_corner: 8
+      shadow_offset_x: 4
+      shadow_offset_y: 4
+      shadow_radius: 0
+      spacing: 13
     mark_text: ""
     mouse_hover_ms: 0
     paging_on_scroll: true

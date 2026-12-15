@@ -17,9 +17,8 @@ schema_list:
   - schema: double_pinyin_mspy     # 微软双拼
   - schema: double_pinyin_sogou    # 搜狗双拼
   - schema: double_pinyin_flypy    # 小鹤双拼
-  # - schema: double_pinyin_ziguang  # 紫光双拼
-  # - schema: double_pinyin_jiajia   # 拼音加加双拼
-  - schema: latex                  # Latex 输入
+  - schema: double_pinyin_ziguang  # 紫光双拼
+  - schema: double_pinyin_jiajia   # 拼音加加双拼
 
 
 # 菜单
@@ -33,7 +32,7 @@ menu:
 switcher:
   caption: 「方案选单」
   hotkeys:
-    # - F4
+    - F4
     - Control+grave
     - Control+Shift+grave
     # - Alt+grave
@@ -230,8 +229,8 @@ key_binder:
     - { when: has_menu, accept: equal, send: Page_Down }
 
     # 翻页 , .
-    - { when: has_menu, accept: comma, send: Page_Up }
-    - { when: has_menu, accept: period, send: Page_Down }
+    # - { when: has_menu, accept: comma, send: Page_Up }
+    # - { when: has_menu, accept: period, send: Page_Down }
 
     # 翻页 [ ]  ⚠️ 开启时请修改上面以词定字的快捷键
     # - { when: has_menu, accept: bracketleft, send: Page_Up }
@@ -285,7 +284,6 @@ key_binder:
     - {accept: KP_8, send: 8, when: composing}
     - {accept: KP_9, send: 9, when: composing}
     - {accept: KP_Decimal, send: period, when: composing}
-    - {accept: KP_Enter, send: Return, when: composing}
     # 将小键盘 + - * / 映射到主键盘，使计算器 如 1+2-3*4 可使用小键盘输入
     - {accept: KP_Multiply, send: asterisk, when: composing}
     - {accept: KP_Add,      send: plus,     when: composing}

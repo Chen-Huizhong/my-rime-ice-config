@@ -57,7 +57,6 @@ engine:
 #    - lua_filter@*wubi86_jidian_single_char_only # 纯单字
 
 
-
 # 自动造词功能：参阅： https://github.com/KyleBing/rime-wubi86-jidian#6-%E5%BC%80%E5%90%AF%E8%87%AA%E5%8A%A8%E9%80%A0%E8%AF%8D
 
 speller:
