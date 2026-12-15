@@ -8,3 +8,20 @@ patch:
   translator/preedit_format:
     - xform/ü/v/
     - xform/(?<=[A-Z])\s(?=[A-Z])//
+
+  # Recognize LaTeX brackets before Flypy's character-selection shortcuts.
+  engine/processors/@0: ascii_composer
+  engine/processors/@1: recognizer
+  engine/processors/@2: lua_processor@*select_character
+  engine/processors/@before 1: lua_processor@*double_backslash
+
+  # Match commands even after pending Chinese text. Keep digits for selection
+  # except in subscripts and superscripts.
+  recognizer/patterns/latex: '\\([A-Za-z]*|[_^]([A-Za-z]*|[0-9()+=-])|->?|<-?|[\[\]()]{1,2})$'
+  schema/dependencies/+:
+    - latex
+  engine/translators/+:
+    - table_translator@latex
+  latex:
+    __include: latex.schema:/translator
+    tag: latex
