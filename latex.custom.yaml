@@ -4,6 +4,8 @@ patch:
       states: [LaTeX, A]
       reset: 1
 
+  speller/initials: '\'
+
   # Let the speller consume '-' and '=' in codes before the paging shortcuts.
   engine/processors:
     - ascii_composer
